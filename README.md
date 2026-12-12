@@ -1,9 +1,8 @@
-# TBox: transceiver companion box
+# TBox
 
-A shack interface box between a pair of operator headsets and a ham
-transceiver: two mixable microphone channels, dual stereo headphone
-outputs, an isolated stereo line out, PTT inputs with selectable override,
-and a generic rig connector with rig-specific cables.
+A companion box between two operator headsets and a ham transceiver:
+mixable mics, dual headphone outputs, an isolated line out, PTT with
+override, and rig-specific cables.
 
 | Path | What |
 |---|---|
@@ -13,8 +12,4 @@ and a generic rig connector with rig-specific cables.
 | `reviews/` | design reviews |
 | `third_party/` | reference datasheets |
 
-Designed in KiCad 10. Custom symbols, footprints and 3D models come from
-[kicad_libs](https://github.com/charlieh0tel/kicad_libs): clone it (with
-`git-lfs`) and set the KiCad path variable `CH_KICAD` to the clone.
-
-Split out of [ee_stuff](https://github.com/charlieh0tel/ee_stuff) with history.
+Needs [kicad_libs](https://github.com/charlieh0tel/kicad_libs), with the KiCad path variable `CH_KICAD` set to your clone.
